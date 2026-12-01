@@ -1,0 +1,29 @@
+# Advent of Code puzzle inputs (not to be shared)
+input.txt
+**/input.txt
+
+# Advent of Code puzzle examples (no need to share)
+example.txt
+**/example.txt
+
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment (e.g. AoC session cookie)
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
