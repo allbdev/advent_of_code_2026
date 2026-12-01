@@ -26,7 +26,6 @@ function orderIds(file: string): OrdenedArray {
     }
 
     return Object.entries(results).sort((a, b) => b[1] - a[1])
-    // return Object.entries(results).sort((a, b) => b[1] - a[1])
 }
 
 // Get the top 3
