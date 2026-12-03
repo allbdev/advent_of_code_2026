@@ -26,8 +26,6 @@ function solve() {
             distance = nextIndex + 6 - currentIndex
         }
 
-        console.log({ nextIndex, distance, currentIndex, letter })
-
         total += distance
         currentIndex = nextIndex
     }
