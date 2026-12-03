@@ -46,7 +46,9 @@ Because Node only strips types, stick to erasable TypeScript syntax: no `enum`, 
 
 | Day | Puzzle | Part 1 | Part 2 |
 | --- | ------ | :----: | :----: |
-| 01  |        | ✅      | ✅      |
+| 01  |        | ✅      | ✅    |
+| 02  |        | ✅      | ✅    |
+| 03  |        | ✅      | ✅    |
 
 ## A note on puzzle inputs
 
