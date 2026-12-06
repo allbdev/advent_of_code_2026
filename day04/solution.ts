@@ -35,7 +35,6 @@ function findMinimum(file: string) {
             continue
         }
 
-        let tempLine = ''
         let mapping: { [key: string]: string } = {}
 
         let counter = 0
@@ -48,15 +47,11 @@ function findMinimum(file: string) {
 
                 if (!letterInMapping) {
                     mapping[String(position)] = letter
-                    tempLine += letter
                 } else if (mapping[positionInMapping] !== letter) {
                     k++
-                    tempLine = ''
                     counter = -1
                     mapping = {}
                     // restart loop
-                } else {
-                    tempLine += letter
                 }
             }
             counter++
